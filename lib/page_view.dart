@@ -16,7 +16,7 @@ class _PageViewIntroState extends State<PageViewIntro> {
 
   final List<OnBoardingModel> onBoardingList = [
     OnBoardingModel(
-      title: 'Get Rid of Third Person',
+      title: 'Get Rid of Third Person' ,
       description:
       'Using this application you can get rid of paying commission fee to third person. Now you can directly chat with sellers and deal with them.',
       image: 'assets/images/img_2.png',
